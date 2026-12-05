@@ -1,3 +1,5 @@
+"""Fridge Raid Breakfast entry: writes the 10-minute cheesy veggie breakfast wrap recipe to /output/entry.txt."""
+
 import os
 
 ENTRY = """The 10-Minute Cheesy Veggie Breakfast Wrap
